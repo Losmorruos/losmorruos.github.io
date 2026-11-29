@@ -518,7 +518,7 @@
       "home": true,
       "jornada": 3,
       "place": "Cancha Fútbol · La Lajita",
-      "result": null,
+      "result": "7/12 · 12/4",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
@@ -794,15 +794,15 @@
     {
       "pos": 1,
       "team": "Menta y Chocolate",
-      "pj": 2,
+      "pj": 3,
       "g": 1,
-      "e": 1,
+      "e": 2,
       "p": 0,
-      "pts": 3,
-      "tf": 43,
-      "tc": 22,
-      "dif": 21,
-      "total": 65
+      "pts": 4,
+      "tf": 59,
+      "tc": 41,
+      "dif": 18,
+      "total": 100
     },
     {
       "pos": 2,
@@ -819,6 +819,19 @@
     },
     {
       "pos": 3,
+      "team": "La Lajita",
+      "pj": 3,
+      "g": 1,
+      "e": 1,
+      "p": 1,
+      "pts": 3,
+      "tf": 50,
+      "tc": 48,
+      "dif": 2,
+      "total": 98
+    },
+    {
+      "pos": 4,
       "team": "La Burrera",
       "pj": 2,
       "g": 1,
@@ -831,7 +844,7 @@
       "total": 70
     },
     {
-      "pos": 4,
+      "pos": 5,
       "team": "Tarajalejo",
       "pj": 3,
       "g": 1,
@@ -842,19 +855,6 @@
       "tc": 59,
       "dif": -2,
       "total": 116
-    },
-    {
-      "pos": 5,
-      "team": "La Lajita",
-      "pj": 2,
-      "g": 1,
-      "e": 0,
-      "p": 1,
-      "pts": 2,
-      "tf": 31,
-      "tc": 32,
-      "dif": -1,
-      "total": 63
     },
     {
       "pos": 6,
@@ -1046,6 +1046,11 @@
               "home": "Pájara B",
               "away": "Tarajalejo",
               "score": "4/12 · 10/12"
+            },
+            {
+              "home": "La Lajita",
+              "away": "Menta y Chocolate",
+              "score": "7/12 · 12/4"
             }
           ]
         }

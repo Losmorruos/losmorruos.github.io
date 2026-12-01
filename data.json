@@ -135,14 +135,14 @@
     {
       "pos": 2,
       "team": "El Tablero",
-      "pj": 2,
-      "g": 1,
+      "pj": 3,
+      "g": 2,
       "e": 1,
       "p": 0,
-      "pts": 3,
-      "tf": 46,
-      "tc": 21,
-      "dif": 25
+      "pts": 5,
+      "tf": 70,
+      "tc": 28,
+      "dif": 42
     },
     {
       "pos": 3,
@@ -183,14 +183,14 @@
     {
       "pos": 6,
       "team": "Atlético Pájara A",
-      "pj": 2,
+      "pj": 3,
       "g": 0,
       "e": 0,
-      "p": 2,
+      "p": 3,
       "pts": 0,
-      "tf": 21,
-      "tc": 49,
-      "dif": -28
+      "tf": 28,
+      "tc": 73,
+      "dif": -45
     }
   ],
   "standings": [
@@ -991,6 +991,16 @@
               "home": "La Marisma",
               "away": "El Cuchillete",
               "score": "9/12 · 11/12"
+            }
+          ]
+        },
+        {
+          "jornada": 4,
+          "matches": [
+            {
+              "home": "El Tablero",
+              "away": "Atlético Pájara A",
+              "score": "12/4 · 12/3"
             }
           ]
         }

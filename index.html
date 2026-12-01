@@ -2075,13 +2075,38 @@ Chándal|45€|Chándal completo|si"></textarea>
         const scheduled = new Date(String(m.date) + "T" + time + ":00");
         return !Number.isNaN(scheduled.getTime()) && scheduled >= now;
       };
-      if (Array.isArray(data.nextMatches) && data.nextMatches.length) {
-        return data.nextMatches.filter(isUpcoming);
-      }
-      if (data.nextMatch && isUpcoming(data.nextMatch)) {
-        return [data.nextMatch];
-      }
-      return [];
+      const matches = Array.isArray(data.nextMatches) && data.nextMatches.length
+        ? data.nextMatches.slice()
+        : (data.nextMatch ? [data.nextMatch] : []);
+      // Partidos confirmados para mostrar en la portada.
+      const confirmed = [
+        {
+          team: "Morro Jable A",
+          date: "2026-12-02",
+          time: "19:00",
+          rival: "Tamasite",
+          home: false,
+          result: null,
+          place: "Frente al Hotel Las Playitas",
+          comp: "1ª Categoría Masculina · Grupo Segundo (B)"
+        },
+        {
+          team: "La Lajita",
+          date: "2026-12-03",
+          time: "19:00",
+          rival: "Tarajalejo",
+          home: false,
+          result: null,
+          place: "Tarajalejo",
+          comp: "2ª Categoría Masculina · Grupo Cuarto (D)"
+        }
+      ];
+      confirmed.forEach(match => {
+        const index = matches.findIndex(item => item && item.team === match.team);
+        if (index >= 0) matches[index] = match;
+        else matches.push(match);
+      });
+      return matches.filter(isUpcoming);
     }
     // Actualizar la portada automáticamente cuando pase la fecha y hora de un partido.
     setInterval(() => {

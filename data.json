@@ -32,22 +32,23 @@
       "jornada": 3,
       "place": "Cancha Fútbol · La Lajita",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
-    },
-    {
-      "team": "Morro Jable A",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "rival": "Tamasite",
-      "home": false,
-      "result": null,
-      "jornada": 4,
-      "place": "Entrada hotel · Las Playitas",
-      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     }
   ],
   "standingsA": [
     {
       "pos": 1,
+      "team": "Tamasite",
+      "pj": 4,
+      "g": 3,
+      "e": 1,
+      "p": 0,
+      "pts": 7,
+      "tf": 90,
+      "tc": 38,
+      "dif": 52
+    },
+    {
+      "pos": 2,
       "team": "Pollo Maguez",
       "pj": 3,
       "g": 2,
@@ -57,18 +58,6 @@
       "tf": 71,
       "tc": 30,
       "dif": 41
-    },
-    {
-      "pos": 2,
-      "team": "Tamasite",
-      "pj": 3,
-      "g": 2,
-      "e": 1,
-      "p": 0,
-      "pts": 5,
-      "tf": 66,
-      "tc": 30,
-      "dif": 36
     },
     {
       "pos": 3,
@@ -97,14 +86,14 @@
     {
       "pos": 5,
       "team": "Morro Jable A",
-      "pj": 3,
+      "pj": 4,
       "g": 1,
       "e": 0,
-      "p": 2,
+      "p": 3,
       "pts": 2,
-      "tf": 44,
-      "tc": 62,
-      "dif": -18
+      "tf": 52,
+      "tc": 86,
+      "dif": -34
     },
     {
       "pos": 6,
@@ -196,6 +185,18 @@
   "standings": [
     {
       "pos": 1,
+      "team": "Tamasite",
+      "pj": 4,
+      "g": 3,
+      "e": 1,
+      "p": 0,
+      "pts": 7,
+      "tf": 90,
+      "tc": 38,
+      "dif": 52
+    },
+    {
+      "pos": 2,
       "team": "Pollo Maguez",
       "pj": 3,
       "g": 2,
@@ -205,18 +206,6 @@
       "tf": 71,
       "tc": 30,
       "dif": 41
-    },
-    {
-      "pos": 2,
-      "team": "Tamasite",
-      "pj": 3,
-      "g": 2,
-      "e": 1,
-      "p": 0,
-      "pts": 5,
-      "tf": 66,
-      "tc": 30,
-      "dif": 36
     },
     {
       "pos": 3,
@@ -245,14 +234,14 @@
     {
       "pos": 5,
       "team": "Morro Jable A",
-      "pj": 3,
+      "pj": 4,
       "g": 1,
       "e": 0,
-      "p": 2,
+      "p": 3,
       "pts": 2,
-      "tf": 44,
-      "tc": 62,
-      "dif": -18
+      "tf": 52,
+      "tc": 86,
+      "dif": -34
     },
     {
       "pos": 6,
@@ -307,7 +296,7 @@
       "time": "19:00",
       "rival": "Tamasite",
       "home": false,
-      "result": null,
+      "result": "12/5 · 12/3",
       "jornada": 4,
       "place": "Entrada hotel · Las Playitas",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
@@ -768,7 +757,7 @@
       "time": "10:12"
     }
   ],
-  "_syncStamp": "2026-11-27T21:13:14.643Z",
+  "_syncStamp": "2026-12-02T21:38:22.205Z",
   "trainings": [],
   "gallery": [],
   "venue": {
@@ -931,6 +920,16 @@
               "home": "Tamasite",
               "away": "Lajares",
               "score": "12/4 · 12/7"
+            }
+          ]
+        },
+        {
+          "jornada": 4,
+          "matches": [
+            {
+              "home": "Tamasite",
+              "away": "Morro Jable A",
+              "score": "12/5 · 12/3"
             }
           ]
         }

@@ -112,14 +112,14 @@
     {
       "pos": 1,
       "team": "Cualquier Cosa",
-      "pj": 3,
-      "g": 3,
+      "pj": 4,
+      "g": 4,
       "e": 0,
       "p": 0,
-      "pts": 6,
-      "tf": 73,
-      "tc": 32,
-      "dif": 41
+      "pts": 8,
+      "tf": 97,
+      "tc": 51,
+      "dif": 46
     },
     {
       "pos": 2,
@@ -148,38 +148,38 @@
     {
       "pos": 4,
       "team": "El Cuchillete",
-      "pj": 3,
+      "pj": 4,
       "g": 1,
       "e": 1,
-      "p": 1,
+      "p": 2,
       "pts": 3,
-      "tf": 42,
-      "tc": 57,
-      "dif": -15
+      "tf": 61,
+      "tc": 81,
+      "dif": -20
     },
     {
       "pos": 5,
-      "team": "La Marisma",
-      "pj": 3,
-      "g": 0,
-      "e": 1,
-      "p": 2,
-      "pts": 1,
-      "tf": 42,
-      "tc": 70,
-      "dif": -28
+      "team": "Atlético Pájara A",
+      "pj": 4,
+      "g": 1,
+      "e": 0,
+      "p": 3,
+      "pts": 2,
+      "tf": 52,
+      "tc": 87,
+      "dif": -35
     },
     {
       "pos": 6,
-      "team": "Atlético Pájara A",
-      "pj": 3,
+      "team": "La Marisma",
+      "pj": 4,
       "g": 0,
-      "e": 0,
+      "e": 1,
       "p": 3,
-      "pts": 0,
-      "tf": 28,
-      "tc": 73,
-      "dif": -45
+      "pts": 1,
+      "tf": 56,
+      "tc": 94,
+      "dif": -38
     }
   ],
   "standings": [
@@ -586,6 +586,28 @@
       "place": "Campo Lucha · Las Playitas",
       "result": null,
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Cualquier Cosa",
+      "date": "",
+      "time": "",
+      "rival": "El Cuchillete",
+      "home": true,
+      "result": "12/9 · 12/10",
+      "jornada": null,
+      "place": "",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "Atlético Pájara A",
+      "date": "",
+      "time": "",
+      "rival": "La Marisma",
+      "home": true,
+      "result": "12/6 · 12/8",
+      "jornada": null,
+      "place": "",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     }
   ],
   "players": [

@@ -1383,28 +1383,35 @@ Chándal|45€|Chándal completo|si"></textarea>
       document.getElementById("standings-body-b").innerHTML = getStandingsB().map(rowStanding).join("") || '<tr><td colspan="7" class="py-4 px-3 text-gray-500 text-sm">Sin clasificación</td></tr>';
     }
 
+    function parseMatchSets(result) {
+      return String(result || "").split(/[·-]/).map(part => {
+        const match = part.match(/(\\d+)\\s*\\/\\s*(\\d+)/);
+        return match ? [+match[1], +match[2]] : null;
+      }).filter(Boolean);
+    }
+
     function renderCalendario() {
-      const sorted = [...(data.matches || [])].sort((a, b) => a.date.localeCompare(b.date));
+      const sorted = [...(data.matches || [])].sort((a, b) => (a.date || "").localeCompare(b.date || ""));
       document.getElementById("calendario-list").innerHTML = sorted.map(m => {
         const isPast = !!m.result;
-        const [g1, g2] = m.result ? m.result.split("-").map(Number) : [null, null];
-        const won = isPast && ((m.home && g1 > g2) || (!m.home && g2 > g1));
-        const lost = isPast && ((m.home && g1 < g2) || (!m.home && g2 < g1));
+        const sets = isPast ? parseMatchSets(m.result) : [];
+        const won = isPast && sets.length > 0 && sets.every(([a, b]) => m.home ? a > b : b > a);
+        const lost = isPast && sets.length > 0 && sets.every(([a, b]) => m.home ? a < b : b < a);
         const us = ourTeamName(m);
-        return `<div class="card p-3"><div class="flex justify-between mb-1"><span class="text-[11px] text-gray-500">${m.team ? m.team + " · " : ""}Jornada ${m.jornada || "—"}</span><span class="text-[11px] ${isPast ? 'text-gray-500' : 'text-gold'}">${formatDate(m.date)} · ${m.time || ""}</span></div>
-          <div class="flex items-center justify-between"><p class="font-medium text-sm">${m.home ? '<span class="text-gold">' + us + '</span>' : m.rival}${isPast ? ` <span class="text-gold">${m.home ? g1 : g2}</span>` : ''}<span class="text-gray-500 mx-1">vs</span>${m.home ? m.rival : '<span class="text-gold">' + us + '</span>'}${isPast ? ` <span class="text-gold">${m.home ? g2 : g1}</span>` : ''}</p>
+        return `<div class="card p-3"><div class="flex justify-between mb-1"><span class="text-[11px] text-gray-500">${m.team ? m.team + " · " : ""}Jornada ${m.jornada || "—"}</span><span class="text-[11px] ${isPast ? 'text-gray-500' : 'text-gold'}">${m.date ? formatDate(m.date) : (isPast ? "Fecha no indicada" : "")} · ${m.time || ""}</span></div>
+          <div class="flex items-center justify-between"><p class="font-medium text-sm">${m.home ? '<span class="text-gold">' + us + '</span>' : m.rival}<span class="text-gray-500 mx-1">vs</span>${m.home ? m.rival : '<span class="text-gold">' + us + '</span>'}${isPast ? ` <span class="text-gold font-bold">· ${m.result}</span>` : ''}</p>
           ${isPast ? `<span class="text-[11px] px-2 py-0.5 rounded-full font-bold ${won ? 'badge-win' : lost ? 'badge-loss' : 'badge-draw'}">${won ? 'V' : lost ? 'D' : 'E'}</span>` : '<span class="text-[11px] text-gold">Pendiente</span>'}</div></div>`;
       }).join("") || '<p class="text-sm text-gray-500">Sin partidos</p>';
     }
 
     function renderResultados() {
-      const past = (data.matches || []).filter(m => m.result).sort((a, b) => b.date.localeCompare(a.date));
+      const past = (data.matches || []).filter(m => m.result).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
       document.getElementById("resultados-list").innerHTML = past.map(m => {
-        const [g1, g2] = m.result.split("-").map(Number);
-        const won = (m.home && g1 > g2) || (!m.home && g2 > g1);
-        const lost = (m.home && g1 < g2) || (!m.home && g2 < g1);
+        const sets = parseMatchSets(m.result);
+        const won = sets.length > 0 && sets.every(([a, b]) => m.home ? a > b : b > a);
+        const lost = sets.length > 0 && sets.every(([a, b]) => m.home ? a < b : b < a);
         const us = ourTeamName(m);
-        return `<div class="card p-3 flex items-center justify-between"><div><p class="font-medium text-sm">${m.home ? us : m.rival} <span class="text-gold font-bold">${m.home ? g1 : g2}</span> - <span class="text-gold font-bold">${m.home ? g2 : g1}</span> ${m.home ? m.rival : us}</p><p class="text-[11px] text-gray-500">${formatDate(m.date)} · Jornada ${m.jornada || "—"}</p></div>
+        return `<div class="card p-3 flex items-center justify-between"><div><p class="font-medium text-sm">${m.home ? us : m.rival} <span class="text-gold font-bold">· ${m.result}</span> <span class="text-gray-500">${m.home ? m.rival : us}</span></p><p class="text-[11px] text-gray-500">${m.date ? formatDate(m.date) : "Fecha no indicada"} · Jornada ${m.jornada || "—"}</p></div>
           <span class="text-[11px] px-2 py-1 rounded-full font-bold ${won ? 'badge-win' : lost ? 'badge-loss' : 'badge-draw'}">${won ? 'V' : lost ? 'D' : 'E'}</span></div>`;
       }).join("") || '<p class="text-sm text-gray-500">Sin resultados</p>';
     }

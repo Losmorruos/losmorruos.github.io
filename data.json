@@ -608,6 +608,17 @@
       "jornada": null,
       "place": "",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "La Lajita",
+      "date": "2026-12-03",
+      "time": "19:00",
+      "rival": "Tarajalejo",
+      "home": false,
+      "result": "6/12 · 1/12",
+      "jornada": 4,
+      "place": "Tarajalejo",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],
   "players": [
@@ -804,6 +815,19 @@
   "standingsL": [
     {
       "pos": 1,
+      "team": "La Lajita",
+      "pj": 4,
+      "g": 2,
+      "e": 1,
+      "p": 1,
+      "pts": 6,
+      "tf": 74,
+      "tc": 55,
+      "dif": 19,
+      "total": 129
+    },
+    {
+      "pos": 2,
       "team": "Menta y Chocolate",
       "pj": 3,
       "g": 1,
@@ -816,7 +840,7 @@
       "total": 100
     },
     {
-      "pos": 2,
+      "pos": 3,
       "team": "Tequital",
       "pj": 2,
       "g": 1,
@@ -827,19 +851,6 @@
       "tc": 25,
       "dif": 20,
       "total": 70
-    },
-    {
-      "pos": 3,
-      "team": "La Lajita",
-      "pj": 3,
-      "g": 1,
-      "e": 1,
-      "p": 1,
-      "pts": 3,
-      "tf": 50,
-      "tc": 48,
-      "dif": 2,
-      "total": 98
     },
     {
       "pos": 4,
@@ -857,15 +868,15 @@
     {
       "pos": 5,
       "team": "Tarajalejo",
-      "pj": 3,
+      "pj": 4,
       "g": 1,
       "e": 1,
-      "p": 1,
+      "p": 2,
       "pts": 3,
-      "tf": 57,
-      "tc": 59,
-      "dif": -2,
-      "total": 116
+      "tf": 64,
+      "tc": 76,
+      "dif": -12,
+      "total": 140
     },
     {
       "pos": 6,
@@ -1082,6 +1093,16 @@
               "home": "La Lajita",
               "away": "Menta y Chocolate",
               "score": "7/12 · 12/4"
+            }
+          ]
+        },
+        {
+          "jornada": 4,
+          "matches": [
+            {
+              "home": "Tarajalejo",
+              "away": "La Lajita",
+              "score": "6/12 · 1/12"
             }
           ]
         }

@@ -1,4 +1,4 @@
-const CACHE = "los-morruos-app-v58";
+const CACHE = "los-morruos-app-v59";
 const ASSETS = [
   "./",
   "./index.html",

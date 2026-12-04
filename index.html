@@ -2197,7 +2197,7 @@ Chándal|45€|Chándal completo|si"></textarea>
         }).join("");
       }
 
-      const past = (data.matches || []).filter(m => m.result).sort((a,b) => b.date.localeCompare(a.date)).slice(0, 3);
+      const past = (data.matches || []).filter(m => m && m.result).sort((a,b) => String(b.date || "").localeCompare(String(a.date || ""))).slice(0, 3);
       document.getElementById("home-results").innerHTML = past.map(m => {
         const raw = String(m.result || "");
         const sets = raw.split("·").map(part => part.trim().split("/").map(Number)).filter(pair => pair.length === 2 && pair.every(Number.isFinite));

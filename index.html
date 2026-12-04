@@ -1921,15 +1921,19 @@ Chándal|45€|Chándal completo|si"></textarea>
       };
     }
     async function fetchLocalDataJson() {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 7000);
       try {
-        const res = await fetch("./data.json", { cache: "no-store" });
+        const res = await fetch("./data.json", { cache: "no-store", signal: controller.signal });
         if (!res.ok) return null;
         const record = await res.json();
         if (!record || typeof record !== "object") return null;
         return record;
       } catch (e) {
-        console.warn("Local data.json fetch failed", e);
+        console.warn("Local data.json fetch failed or timed out", e);
         return null;
+      } finally {
+        clearTimeout(timeout);
       }
     }
     async function refreshDataInBackground() {

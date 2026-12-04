@@ -2381,7 +2381,7 @@ Chándal|45€|Chándal completo|si"></textarea>
     }
     function parseMatchSets(result) {
       return String(result || "").split(/[·-]/).map(part => {
-        const match = part.match(/(\\d+)\\s*\\/\\s*(\\d+)/);
+        const match = part.match(/(\d+)\s*\/\s*(\d+)/);
         return match ? [+match[1], +match[2]] : null;
       }).filter(Boolean);
     }

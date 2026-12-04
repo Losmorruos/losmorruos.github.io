@@ -1703,16 +1703,20 @@ Chándal|45€|Chándal completo|si"></textarea>
     // El parámetro ?t= evita que el navegador o GitHub sirvan una copia en caché.
     async function fetchRemote() {
       if (!githubConfigured()) return null;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 7000);
       try {
-        const res = await fetch(githubRawUrl(), { cache: "no-store" });
+        const res = await fetch(githubRawUrl(), { cache: "no-store", signal: controller.signal });
         if (!res.ok) return null;
         const record = await res.json();
         if (!record || typeof record !== "object") return null;
         if (!record.standings && !record.standingsA && !record.matches && !record.nextMatch && !record.players) return null;
         return record;
       } catch (e) {
-        console.warn("Remote fetch failed", e);
+        console.warn("Remote fetch failed or timed out", e);
         return null;
+      } finally {
+        clearTimeout(timeout);
       }
     }
 

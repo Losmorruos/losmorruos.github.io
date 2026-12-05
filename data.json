@@ -61,27 +61,27 @@
     },
     {
       "pos": 3,
-      "team": "La Placeta",
-      "pj": 3,
-      "g": 1,
+      "team": "Chamajo Tindaya",
+      "pj": 4,
+      "g": 2,
       "e": 1,
       "p": 1,
-      "pts": 3,
-      "tf": 48,
+      "pts": 5,
+      "tf": 65,
       "tc": 60,
-      "dif": -12
+      "dif": 5
     },
     {
       "pos": 4,
-      "team": "Chamajo Tindaya",
-      "pj": 3,
+      "team": "La Placeta",
+      "pj": 4,
       "g": 1,
       "e": 1,
-      "p": 1,
+      "p": 2,
       "pts": 3,
-      "tf": 41,
-      "tc": 54,
-      "dif": -13
+      "tf": 54,
+      "tc": 84,
+      "dif": -30
     },
     {
       "pos": 5,
@@ -209,27 +209,27 @@
     },
     {
       "pos": 3,
-      "team": "La Placeta",
-      "pj": 3,
-      "g": 1,
+      "team": "Chamajo Tindaya",
+      "pj": 4,
+      "g": 2,
       "e": 1,
       "p": 1,
-      "pts": 3,
-      "tf": 48,
+      "pts": 5,
+      "tf": 65,
       "tc": 60,
-      "dif": -12
+      "dif": 5
     },
     {
       "pos": 4,
-      "team": "Chamajo Tindaya",
-      "pj": 3,
+      "team": "La Placeta",
+      "pj": 4,
       "g": 1,
       "e": 1,
-      "p": 1,
+      "p": 2,
       "pts": 3,
-      "tf": 41,
-      "tc": 54,
-      "dif": -13
+      "tf": 54,
+      "tc": 84,
+      "dif": -30
     },
     {
       "pos": 5,
@@ -619,6 +619,17 @@
       "jornada": 4,
       "place": "Tarajalejo",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "La Placeta",
+      "date": "",
+      "time": "",
+      "rival": "Tindaya Chamajos",
+      "home": true,
+      "result": "1/12 · 5/12",
+      "jornada": 4,
+      "place": "",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     }
   ],
   "players": [
@@ -963,6 +974,11 @@
               "home": "Tamasite",
               "away": "Morro Jable A",
               "score": "12/5 · 12/3"
+            },
+            {
+              "home": "La Placeta",
+              "away": "Tindaya Chamajos",
+              "score": "1/12 · 5/12"
             }
           ]
         }

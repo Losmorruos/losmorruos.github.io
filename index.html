@@ -2090,21 +2090,7 @@ Chándal|45€|Chándal completo|si"></textarea>
         }
       });
       try { if (adminOk) fillAdminForms(); } catch (e) { console.warn("fillAdminForms", e); renderErrors.push("Admin: " + e.message); }
-      // Diagnóstico temporal visible para localizar fallos que antes solo aparecían en la consola.
-      let diagnostic = document.getElementById("morruos-diagnostic");
-      if (!diagnostic) {
-        diagnostic = document.createElement("div");
-        diagnostic.id = "morruos-diagnostic";
-        diagnostic.style.cssText = "position:fixed;left:8px;right:8px;bottom:82px;z-index:99999;padding:10px 12px;border:1px solid #d6b52c;border-radius:10px;background:#171717;color:#fff;font:12px/1.45 system-ui;max-height:28vh;overflow:auto;white-space:pre-wrap";
-        document.body.appendChild(diagnostic);
-      }
-      const counts = "Datos: resultados " + ((data && data.matches) ? data.matches.filter(m => m && m.result).length : "sin cargar")
-        + " · clasificación A " + ((data && data.standingsA) ? data.standingsA.length : 0)
-        + " · B " + ((data && data.standingsB) ? data.standingsB.length : 0)
-        + " · La Lajita " + ((data && data.standingsL) ? data.standingsL.length : 0);
-      diagnostic.textContent = renderErrors.length
-        ? "DIAGNÓSTICO TEMPORAL\n" + counts + "\nErrores: " + renderErrors.join(" | ")
-        : "DIAGNÓSTICO TEMPORAL\n" + counts + "\nLas secciones se han ejecutado sin errores detectados.";
+
     }
 
     function normalizeNextMatches(src) {

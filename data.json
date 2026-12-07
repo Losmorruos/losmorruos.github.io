@@ -49,7 +49,7 @@
     },
     {
       "pos": 2,
-      "team": "Pollo Maguez",
+      "team": "Pollo Máguez",
       "pj": 3,
       "g": 2,
       "e": 1,
@@ -61,7 +61,7 @@
     },
     {
       "pos": 3,
-      "team": "Chamajo Tindaya",
+      "team": "Tindaya Chamajo",
       "pj": 4,
       "g": 2,
       "e": 1,
@@ -117,33 +117,33 @@
       "e": 0,
       "p": 0,
       "pts": 8,
-      "tf": 97,
+      "tf": 96,
       "tc": 51,
-      "dif": 46
+      "dif": 45
     },
     {
       "pos": 2,
       "team": "El Tablero",
-      "pj": 3,
-      "g": 2,
+      "pj": 4,
+      "g": 3,
       "e": 1,
       "p": 0,
-      "pts": 5,
-      "tf": 70,
-      "tc": 28,
-      "dif": 42
+      "pts": 7,
+      "tf": 94,
+      "tc": 42,
+      "dif": 52
     },
     {
       "pos": 3,
       "team": "Morro Jable B",
-      "pj": 3,
+      "pj": 4,
       "g": 1,
       "e": 1,
-      "p": 1,
+      "p": 2,
       "pts": 3,
-      "tf": 48,
-      "tc": 43,
-      "dif": 5
+      "tf": 62,
+      "tc": 67,
+      "dif": -5
     },
     {
       "pos": 4,
@@ -166,20 +166,20 @@
       "p": 3,
       "pts": 2,
       "tf": 52,
-      "tc": 87,
-      "dif": -35
+      "tc": 88,
+      "dif": -36
     },
     {
       "pos": 6,
-      "team": "Las Marismas",
+      "team": "La Marisma",
       "pj": 4,
       "g": 0,
       "e": 1,
       "p": 3,
       "pts": 1,
-      "tf": 56,
+      "tf": 58,
       "tc": 94,
-      "dif": -38
+      "dif": -36
     }
   ],
   "standings": [
@@ -197,7 +197,7 @@
     },
     {
       "pos": 2,
-      "team": "Pollo Maguez",
+      "team": "Pollo Máguez",
       "pj": 3,
       "g": 2,
       "e": 1,
@@ -209,7 +209,7 @@
     },
     {
       "pos": 3,
-      "team": "Chamajo Tindaya",
+      "team": "Tindaya Chamajo",
       "pj": 4,
       "g": 2,
       "e": 1,
@@ -826,55 +826,55 @@
   "standingsL": [
     {
       "pos": 1,
+      "team": "Tequital",
+      "pj": 4,
+      "g": 2,
+      "e": 2,
+      "p": 0,
+      "pts": 6,
+      "tf": 82,
+      "tc": 48,
+      "dif": 34,
+      "total": 130
+    },
+    {
+      "pos": 2,
+      "team": "La Burrera",
+      "pj": 4,
+      "g": 2,
+      "e": 2,
+      "p": 0,
+      "pts": 6,
+      "tf": 77,
+      "tc": 58,
+      "dif": 19,
+      "total": 135
+    },
+    {
+      "pos": 3,
       "team": "La Lajita",
       "pj": 4,
       "g": 2,
       "e": 1,
       "p": 1,
-      "pts": 6,
+      "pts": 5,
       "tf": 74,
       "tc": 55,
       "dif": 19,
       "total": 129
     },
     {
-      "pos": 2,
+      "pos": 4,
       "team": "Menta y Chocolate",
-      "pj": 3,
+      "pj": 4,
       "g": 1,
       "e": 2,
-      "p": 0,
+      "p": 1,
       "pts": 4,
-      "tf": 59,
-      "tc": 41,
-      "dif": 18,
-      "total": 100
-    },
-    {
-      "pos": 3,
-      "team": "Tequital",
-      "pj": 2,
-      "g": 1,
-      "e": 1,
-      "p": 0,
-      "pts": 3,
-      "tf": 45,
-      "tc": 25,
-      "dif": 20,
-      "total": 70
-    },
-    {
-      "pos": 4,
-      "team": "La Burrera",
-      "pj": 2,
-      "g": 1,
-      "e": 1,
-      "p": 0,
-      "pts": 3,
-      "tf": 36,
-      "tc": 34,
-      "dif": 2,
-      "total": 70
+      "tf": 65,
+      "tc": 65,
+      "dif": 0,
+      "total": 130
     },
     {
       "pos": 5,
@@ -885,22 +885,22 @@
       "p": 2,
       "pts": 3,
       "tf": 64,
-      "tc": 76,
-      "dif": -12,
-      "total": 140
+      "tc": 83,
+      "dif": -19,
+      "total": 147
     },
     {
       "pos": 6,
       "team": "Atlético Pájara B",
-      "pj": 3,
+      "pj": 4,
       "g": 0,
       "e": 0,
-      "p": 3,
+      "p": 4,
       "pts": 0,
-      "tf": 32,
-      "tc": 72,
-      "dif": -40,
-      "total": 104
+      "tf": 43,
+      "tc": 96,
+      "dif": -53,
+      "total": 139
     }
   ],
   "groupResults": [

@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="logo-192.png" />
   <link rel="apple-touch-icon" sizes="192x192" href="logo-192.png" />
   <link rel="apple-touch-icon" sizes="512x512" href="logo-512.png" />
-  <meta name="app-build" content="2026-10-02-v42"><title>Los Morruos | Club Deportivo de Bola Canaria en Fuerteventura</title>
+  <meta name="app-build" content="2026-12-09-v43"><title>Los Morruos | Club Deportivo de Bola Canaria en Fuerteventura</title>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Club Deportivo Los Morruos" />
   <meta property="og:title" content="Los Morruos | Club Deportivo de Bola Canaria" />
@@ -4534,7 +4534,7 @@ Chándal|45€|Chándal completo|si"></textarea>
       renderAll();
       checkRegistration();
       if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
+        navigator.serviceWorker.register("/sw.js?v=20261209-v43", { scope: "/" }).catch(() => {});
       }
       // En iOS mostrar banner de instalación si no está en modo standalone
       if (isIos() && !isStandalone() && localStorage.getItem(INSTALL_DISMISS_KEY) !== "1") {

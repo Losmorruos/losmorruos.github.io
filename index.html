@@ -1389,34 +1389,6 @@ Chándal|45€|Chándal completo|si"></textarea>
   </div><!-- /.app-shell -->
 
   <script>
-    <script>
-      (function () {
-        function panel(message) {
-          try {
-            var el = document.getElementById("morruos-boot-diagnostic");
-            if (!el) {
-              el = document.createElement("pre");
-              el.id = "morruos-boot-diagnostic";
-              el.style.cssText = "position:fixed;left:8px;right:8px;top:80px;z-index:999999;background:#260d0d;color:#fff;border:2px solid #f5c518;border-radius:10px;padding:12px;font:12px/1.45 monospace;white-space:pre-wrap;max-height:40vh;overflow:auto";
-              (document.body || document.documentElement).appendChild(el);
-            }
-            el.textContent = "REVISIÓN DE ARRANQUE LOS MORRUOS\\n" + message;
-          } catch (_) {}
-        }
-        window.__morruosBootPanel = panel;
-        window.addEventListener("error", function (e) {
-          panel("Error JavaScript: " + (e.message || "desconocido") + "\\nArchivo: " + (e.filename || "") + "\\nLínea: " + (e.lineno || ""));
-        });
-        window.addEventListener("unhandledrejection", function (e) {
-          var reason = e.reason && e.reason.message ? e.reason.message : String(e.reason || "desconocido");
-          panel("Promesa rechazada: " + reason);
-        });
-        setTimeout(function () {
-          if (!window.__morruosInitStarted) panel("El código principal no ha iniciado. Posible error de sintaxis o carga del script.");
-        }, 5000);
-      })();
-    </script>
-    <script>
     const DEFAULT = {
       nextMatch: { team: "Morro Jable A", rival: "C.D. Tefía", date: "2026-09-06", time: "18:00", place: "Cancha Municipal · Puerto del Rosario", home: true, comp: "Liga Insular" },
       nextMatches: [

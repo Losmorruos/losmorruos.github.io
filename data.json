@@ -135,6 +135,18 @@
     },
     {
       "pos": 3,
+      "team": "El Cuchillete",
+      "pj": 5,
+      "g": 1,
+      "e": 2,
+      "p": 2,
+      "pts": 4,
+      "tf": 76,
+      "tc": 94,
+      "dif": -18
+    },
+    {
+      "pos": 4,
       "team": "Morro Jable B",
       "pj": 4,
       "g": 1,
@@ -146,28 +158,16 @@
       "dif": -5
     },
     {
-      "pos": 4,
-      "team": "El Cuchillete",
-      "pj": 4,
-      "g": 1,
-      "e": 1,
-      "p": 2,
-      "pts": 3,
-      "tf": 61,
-      "tc": 81,
-      "dif": -20
-    },
-    {
       "pos": 5,
       "team": "Atlético Pájara A",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
-      "e": 0,
+      "e": 1,
       "p": 3,
-      "pts": 2,
-      "tf": 52,
-      "tc": 88,
-      "dif": -36
+      "pts": 3,
+      "tf": 65,
+      "tc": 103,
+      "dif": -38
     },
     {
       "pos": 6,
@@ -641,6 +641,17 @@
       "jornada": 4,
       "place": "",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "El Cuchillete",
+      "date": "2026-12-10",
+      "time": "",
+      "rival": "Atlético Pájara A",
+      "home": true,
+      "result": "3/12 · 12/1",
+      "jornada": 5,
+      "place": "",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     }
   ],
   "players": [
@@ -812,7 +823,7 @@
       "time": "10:12"
     }
   ],
-  "_syncStamp": "2026-12-02T21:38:22.205Z",
+  "_syncStamp": "2026-12-10T18:22:00.000Z",
   "trainings": [],
   "gallery": [],
   "venue": {
@@ -1065,6 +1076,16 @@
               "home": "El Tablero",
               "away": "Atlético Pájara A",
               "score": "12/4 · 12/3"
+            }
+          ]
+        },
+        {
+          "jornada": 5,
+          "matches": [
+            {
+              "home": "El Cuchillete",
+              "away": "Atlético Pájara A",
+              "score": "3/12 · 12/1"
             }
           ]
         }

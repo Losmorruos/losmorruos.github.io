@@ -1,36 +1,35 @@
 {
   "nextMatch": {
-    "team": "Morro Jable B",
-    "date": "2026-11-24",
+    "team": "Morro Jable A",
+    "date": "2026-12-11",
     "time": "20:00",
-    "rival": "Cualquier Cosa",
-    "home": false,
+    "rival": "La Placeta",
+    "home": true,
     "result": null,
-    "jornada": 3,
-    "place": "Centro Cultural · Tequital",
-    "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    "jornada": 5,
+    "place": "Estación de Guaguas de Morro Jable",
+    "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
   },
   "nextMatches": [
     {
-      "team": "Morro Jable B",
-      "date": "2026-11-24",
+      "team": "Morro Jable A",
+      "date": "2026-12-11",
       "time": "20:00",
-      "rival": "Cualquier Cosa",
-      "home": false,
+      "rival": "La Placeta",
+      "home": true,
       "result": null,
-      "jornada": 3,
-      "place": "Centro Cultural · Tequital",
-      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+      "jornada": 5,
+      "place": "Estación de Guaguas de Morro Jable",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     },
     {
       "team": "La Lajita",
-      "date": "2026-11-28",
+      "date": "2026-12-12",
       "time": "19:00",
-      "rival": "Menta y Chocolate",
+      "rival": "La Burrera",
       "home": true,
       "result": null,
-      "jornada": 3,
-      "place": "Cancha Fútbol · La Lajita",
+      "place": "La Lajita",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],

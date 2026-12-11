@@ -1,27 +1,16 @@
 {
   "nextMatch": {
     "team": "Morro Jable A",
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "time": "20:00",
-    "rival": "La Placeta",
+    "rival": "Pollo Máguez",
     "home": true,
     "result": null,
-    "jornada": 5,
+    "jornada": 6,
     "place": "Estación de Guaguas de Morro Jable",
     "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
   },
   "nextMatches": [
-    {
-      "team": "Morro Jable A",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "rival": "La Placeta",
-      "home": true,
-      "result": null,
-      "jornada": 5,
-      "place": "Estación de Guaguas de Morro Jable",
-      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
-    },
     {
       "team": "La Lajita",
       "date": "2026-12-12",
@@ -31,80 +20,91 @@
       "result": null,
       "place": "La Lajita",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Morro Jable A",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "rival": "Pollo Máguez",
+      "home": true,
+      "result": null,
+      "jornada": 6,
+      "place": "Estación de Guaguas de Morro Jable",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     }
   ],
   "standingsA": [
     {
       "pos": 1,
       "team": "Tamasite",
-      "pj": 4,
-      "g": 3,
+      "pj": 5,
+      "g": 4,
       "e": 1,
       "p": 0,
-      "pts": 7,
-      "tf": 90,
-      "tc": 38,
-      "dif": 52
+      "pts": 9,
+      "tf": 114,
+      "tc": 52,
+      "dif": 62
     },
     {
       "pos": 2,
-      "team": "Pollo Máguez",
-      "pj": 4,
-      "g": 2,
-      "e": 2,
-      "p": 0,
-      "pts": 6,
-      "tf": 87,
-      "tc": 46,
-      "dif": 41
+      "team": "Tindaya Chamajo",
+      "pj": 5,
+      "g": 3,
+      "e": 1,
+      "p": 1,
+      "pts": 7,
+      "tf": 89,
+      "tc": 72,
+      "dif": 17
     },
     {
       "pos": 3,
-      "team": "Tindaya Chamajo",
+      "team": "Pollo Máguez",
       "pj": 4,
       "g": 2,
       "e": 1,
       "p": 1,
       "pts": 5,
-      "tf": 65,
-      "tc": 60,
-      "dif": 5
+      "tf": 85,
+      "tc": 54,
+      "dif": 31
     },
     {
       "pos": 4,
       "team": "La Placeta",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
-      "e": 1,
+      "e": 2,
       "p": 2,
-      "pts": 3,
-      "tf": 54,
-      "tc": 84,
-      "dif": -30
+      "pts": 4,
+      "tf": 75,
+      "tc": 102,
+      "dif": -27
     },
     {
       "pos": 5,
       "team": "Morro Jable A",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
-      "e": 0,
+      "e": 1,
       "p": 3,
-      "pts": 2,
-      "tf": 52,
-      "tc": 86,
-      "dif": -34
+      "pts": 3,
+      "tf": 70,
+      "tc": 107,
+      "dif": -37
     },
     {
       "pos": 6,
       "team": "Lajares",
       "pj": 4,
       "g": 0,
-      "e": 1,
-      "p": 3,
-      "pts": 1,
-      "tf": 54,
-      "tc": 88,
-      "dif": -34
+      "e": 0,
+      "p": 4,
+      "pts": 0,
+      "tf": 50,
+      "tc": 96,
+      "dif": -46
     }
   ],
   "standingsB": [
@@ -185,74 +185,74 @@
     {
       "pos": 1,
       "team": "Tamasite",
-      "pj": 4,
-      "g": 3,
+      "pj": 5,
+      "g": 4,
       "e": 1,
       "p": 0,
-      "pts": 7,
-      "tf": 90,
-      "tc": 38,
-      "dif": 52
+      "pts": 9,
+      "tf": 114,
+      "tc": 52,
+      "dif": 62
     },
     {
       "pos": 2,
-      "team": "Pollo Máguez",
-      "pj": 4,
-      "g": 2,
-      "e": 2,
-      "p": 0,
-      "pts": 6,
-      "tf": 87,
-      "tc": 46,
-      "dif": 41
+      "team": "Tindaya Chamajo",
+      "pj": 5,
+      "g": 3,
+      "e": 1,
+      "p": 1,
+      "pts": 7,
+      "tf": 89,
+      "tc": 72,
+      "dif": 17
     },
     {
       "pos": 3,
-      "team": "Tindaya Chamajo",
+      "team": "Pollo Máguez",
       "pj": 4,
       "g": 2,
       "e": 1,
       "p": 1,
       "pts": 5,
-      "tf": 65,
-      "tc": 60,
-      "dif": 5
+      "tf": 85,
+      "tc": 54,
+      "dif": 31
     },
     {
       "pos": 4,
       "team": "La Placeta",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
-      "e": 1,
+      "e": 2,
       "p": 2,
-      "pts": 3,
-      "tf": 54,
-      "tc": 84,
-      "dif": -30
+      "pts": 4,
+      "tf": 75,
+      "tc": 102,
+      "dif": -27
     },
     {
       "pos": 5,
       "team": "Morro Jable A",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
-      "e": 0,
+      "e": 1,
       "p": 3,
-      "pts": 2,
-      "tf": 52,
-      "tc": 86,
-      "dif": -34
+      "pts": 3,
+      "tf": 70,
+      "tc": 107,
+      "dif": -37
     },
     {
       "pos": 6,
       "team": "Lajares",
       "pj": 4,
       "g": 0,
-      "e": 1,
-      "p": 3,
-      "pts": 1,
-      "tf": 54,
-      "tc": 88,
-      "dif": -34
+      "e": 0,
+      "p": 4,
+      "pts": 0,
+      "tf": 50,
+      "tc": 96,
+      "dif": -46
     }
   ],
   "matches": [
@@ -306,9 +306,9 @@
       "time": "20:00",
       "rival": "La Placeta",
       "home": true,
-      "result": null,
+      "result": "6/12 · 12/9",
       "jornada": 5,
-      "place": "Estación guaguas · Morro Jable",
+      "place": "Estación de Guaguas de Morro Jable",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     },
     {
@@ -651,6 +651,28 @@
       "jornada": 5,
       "place": "",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "Tindaya Chamajo",
+      "date": "",
+      "time": "",
+      "rival": "Lajares",
+      "home": true,
+      "result": "12/3 · 12/9",
+      "jornada": 5,
+      "place": "",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "Pollo Máguez",
+      "date": "",
+      "time": "",
+      "rival": "Tamasite",
+      "home": true,
+      "result": "6/12 · 8/12",
+      "jornada": 5,
+      "place": "",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     }
   ],
   "players": [
@@ -822,7 +844,7 @@
       "time": "10:12"
     }
   ],
-  "_syncStamp": "2026-12-10T18:22:00.000Z",
+  "_syncStamp": "2026-12-11T22:55:39.454Z",
   "trainings": [],
   "gallery": [],
   "venue": {
@@ -1005,6 +1027,26 @@
               "home": "Lajares",
               "away": "Pollo Máguez",
               "score": "4/12 · 12/4"
+            }
+          ]
+        },
+        {
+          "jornada": 5,
+          "matches": [
+            {
+              "home": "Tindaya Chamajo",
+              "away": "Lajares",
+              "score": "12/3 · 12/9"
+            },
+            {
+              "home": "Morro Jable A",
+              "away": "La Placeta",
+              "score": "6/12 · 12/9"
+            },
+            {
+              "home": "Pollo Máguez",
+              "away": "Tamasite",
+              "score": "6/12 · 8/12"
             }
           ]
         }

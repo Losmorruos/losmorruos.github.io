@@ -259,7 +259,7 @@
     {
       "team": "Morro Jable A",
       "date": "2026-11-13",
-      "time": "19:00",
+      "time": "20:00",
       "rival": "Pollo Máguez",
       "home": false,
       "result": "12/1 · 12/7",
@@ -368,8 +368,8 @@
     },
     {
       "team": "Morro Jable B",
-      "date": "2026-11-17",
-      "time": "19:30",
+      "date": "2026-11-12",
+      "time": "20:00",
       "rival": "Atlético Pájara A",
       "home": true,
       "result": "12/6 · 12/1",
@@ -511,17 +511,6 @@
     },
     {
       "team": "La Lajita",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "rival": "La Burrera",
-      "home": false,
-      "jornada": 4,
-      "place": "Campo Lucha · Las Playitas",
-      "result": null,
-      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
-    },
-    {
-      "team": "La Lajita",
       "date": "2026-12-12",
       "time": "19:00",
       "rival": "La Burrera",
@@ -607,17 +596,6 @@
       "jornada": 4,
       "place": "Merendero · Pájara",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
-    },
-    {
-      "team": "La Lajita",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "rival": "Tarajalejo",
-      "home": false,
-      "result": "6/12 · 1/12",
-      "jornada": 4,
-      "place": "Tarajalejo",
-      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
       "team": "La Placeta",
@@ -716,17 +694,6 @@
       "result": "12/4 · 12/3",
       "jornada": 3,
       "place": "Muelle · Gran Tarajal",
-      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
-    },
-    {
-      "team": "Atlético Pájara A",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "rival": "La Marisma",
-      "home": true,
-      "result": "12/6 · 12/10",
-      "jornada": 4,
-      "place": "Merendero · Pájara",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     },
     {

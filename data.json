@@ -515,10 +515,10 @@
       "date": "2026-11-21",
       "time": "19:00",
       "rival": "Atlético Pájara B",
-      "home": true,
+      "home": false,
       "jornada": 2,
-      "place": "Cancha Fútbol · La Lajita",
-      "result": null,
+      "place": "Merendero · Pájara",
+      "result": "0/12 · 8/12",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
@@ -1306,9 +1306,9 @@
           "jornada": 2,
           "matches": [
             {
-              "home": "La Lajita",
-              "away": "Atlético Pájara B",
-              "score": null
+              "home": "Atlético Pájara B",
+              "away": "La Lajita",
+              "score": "0/12 · 8/12"
             },
             {
               "home": "Tarajalejo",
@@ -1378,6 +1378,16 @@
             {
               "home": "Atlético Pájara B",
               "away": "Tequital",
+              "score": null
+            }
+          ]
+        },
+        {
+          "jornada": 7,
+          "matches": [
+            {
+              "home": "La Lajita",
+              "away": "Atlético Pájara B",
               "score": null
             }
           ]

@@ -3278,34 +3278,38 @@ Chándal|45€|Chándal completo|si"></textarea>
       const btnA = document.getElementById("stats-tab-a");
       const btnB = document.getElementById("stats-tab-b");
       const btnL = document.getElementById("stats-tab-l");
-      if (title) title.textContent = team === "L" ? "La Lajita · 2ª Categoría · Grupo G" : team === "B" ? "Morro Jable B · 2ª Categoría" : "Morro Jable A · 1ª Categoría";
+      if (title) title.textContent = team === "L" ? "La Lajita · 2ª Categoría · Grupo D" : team === "B" ? "Morro Jable B · 2ª Categoría" : "Morro Jable A · 1ª Categoría";
       if (btnA) btnA.className = team === "A" ? "flex-1 admin-btn text-sm py-2" : "flex-1 admin-btn-secondary text-sm py-2";
       if (btnB) btnB.className = team === "B" ? "flex-1 admin-btn text-sm py-2" : "flex-1 admin-btn-secondary text-sm py-2";
       if (btnL) btnL.className = team === "L" ? "flex-1 admin-btn text-sm py-2" : "flex-1 admin-btn-secondary text-sm py-2";
 
       const matches = (data.matches || []).filter(m => {
-        const t = (m.team || m.equipo || "A").toString();
-        if (team === "L") return t.toLowerCase().includes("lajita") || t === "L";
-        if (team === "B") return t.includes("B");
-        return (t.includes("A") || (!t.includes("B") && !t)) && !t.toLowerCase().includes("lajita");
+        const t = String(m.team || m.equipo || "").trim().toLowerCase();
+        if (team === "L") return t === "la lajita" || t === "l";
+        if (team === "B") return t === "morro jable b" || t === "b";
+        return t === "morro jable a" || t === "a";
       });
       let played = 0, wins = 0, draws = 0, losses = 0, gf = 0, gc = 0;
       matches.forEach(m => {
         const r = (m.resultado || m.result || "").toString();
-        if (!r || !r.includes("-")) return;
+        const sets = parseMatchSets(r);
+        if (sets.length !== 2) return;
         played++;
-        const [a, b] = r.split("-").map(x => parseInt(x.trim(), 10));
-        if (isNaN(a) || isNaN(b)) return;
         const home = m.local === 1 || m.local === "1" || m.home === true;
-        const us = home ? a : b, them = home ? b : a;
-        gf += us; gc += them;
-        if (us > them) wins++; else if (us < them) losses++; else draws++;
+        const us = sets.map(([h,a]) => home ? h : a);
+        const them = sets.map(([h,a]) => home ? a : h);
+        gf += us[0] + us[1];
+        gc += them[0] + them[1];
+        const wonSets = us.filter((score,i) => score > them[i]).length;
+        if (wonSets === 2) wins++;
+        else if (wonSets === 0) losses++;
+        else draws++;
       });
       const players = (data.players || []).filter(p => {
-        const t = (p.team || p.equipo || "A").toString().toUpperCase();
-        if (team === "L") return t.includes("L") || t.toLowerCase().includes("lajita");
-        if (team === "B") return t.includes("B");
-        return !t.includes("B") && !t.toLowerCase().includes("lajita");
+        const t = String(p.team || p.equipo || "").trim().toUpperCase();
+        if (team === "L") return t === "L" || t === "LA LAJITA";
+        if (team === "B") return t === "B" || t === "MORRO JABLE B";
+        return t === "A" || t === "MORRO JABLE A";
       }).length;
       grid.innerHTML = `
         <div class="stat-card"><div class="val">${played}</div><div class="lbl">Partidos</div></div>

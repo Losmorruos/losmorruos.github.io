@@ -994,6 +994,19 @@
     },
     {
       "pos": 3,
+      "team": "La Lajita",
+      "pj": 5,
+      "g": 2,
+      "e": 2,
+      "p": 1,
+      "pts": 6,
+      "tf": 97,
+      "tc": 77,
+      "dif": 20,
+      "total": 174
+    },
+    {
+      "pos": 4,
       "team": "Menta y Chocolate",
       "pj": 5,
       "g": 2,
@@ -1004,19 +1017,6 @@
       "tc": 69,
       "dif": 20,
       "total": 158
-    },
-    {
-      "pos": 4,
-      "team": "La Lajita",
-      "pj": 4,
-      "g": 1,
-      "e": 2,
-      "p": 1,
-      "pts": 4,
-      "tf": 73,
-      "tc": 69,
-      "dif": 4,
-      "total": 142
     },
     {
       "pos": 5,
@@ -1034,15 +1034,15 @@
     {
       "pos": 6,
       "team": "Atlético Pájara B",
-      "pj": 3,
+      "pj": 4,
       "g": 0,
       "e": 0,
-      "p": 3,
+      "p": 4,
       "pts": 0,
-      "tf": 35,
-      "tc": 72,
-      "dif": -37,
-      "total": 107
+      "tf": 43,
+      "tc": 96,
+      "dif": -53,
+      "total": 139
     }
   ],
   "groupResults": [

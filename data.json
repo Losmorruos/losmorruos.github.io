@@ -12,16 +12,6 @@
   },
   "nextMatches": [
     {
-      "team": "La Lajita",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "rival": "La Burrera",
-      "home": true,
-      "result": null,
-      "place": "La Lajita",
-      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
-    },
-    {
       "team": "Morro Jable A",
       "date": "2026-12-18",
       "time": "20:00",
@@ -31,6 +21,17 @@
       "jornada": 6,
       "place": "Estación de Guaguas de Morro Jable",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "La Lajita",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "rival": "Tequital",
+      "home": true,
+      "result": null,
+      "jornada": 6,
+      "place": "La Lajita · Cancha Fútbol",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],
   "standingsA": [

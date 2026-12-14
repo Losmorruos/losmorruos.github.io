@@ -48,7 +48,7 @@
     },
     {
       "pos": 2,
-      "team": "Tindaya Chamajo",
+      "team": "Tindaya Chamajos",
       "pj": 5,
       "g": 3,
       "e": 1,
@@ -111,26 +111,26 @@
     {
       "pos": 1,
       "team": "Cualquier Cosa",
-      "pj": 5,
+      "pj": 4,
       "g": 4,
-      "e": 1,
+      "e": 0,
       "p": 0,
-      "pts": 9,
-      "tf": 111,
-      "tc": 67,
-      "dif": 44
+      "pts": 8,
+      "tf": 96,
+      "tc": 51,
+      "dif": 45
     },
     {
       "pos": 2,
       "team": "El Tablero",
-      "pj": 5,
+      "pj": 4,
       "g": 3,
-      "e": 2,
+      "e": 1,
       "p": 0,
-      "pts": 8,
-      "tf": 110,
-      "tc": 57,
-      "dif": 53
+      "pts": 7,
+      "tf": 94,
+      "tc": 42,
+      "dif": 52
     },
     {
       "pos": 3,
@@ -196,7 +196,7 @@
     },
     {
       "pos": 2,
-      "team": "Tindaya Chamajo",
+      "team": "Tindaya Chamajos",
       "pj": 5,
       "g": 3,
       "e": 1,
@@ -291,8 +291,8 @@
     },
     {
       "team": "Morro Jable A",
-      "date": "2026-12-02",
-      "time": "19:00",
+      "date": "2026-12-04",
+      "time": "20:00",
       "rival": "Tamasite",
       "home": false,
       "result": "12/5 · 12/3",
@@ -390,7 +390,7 @@
     },
     {
       "team": "Morro Jable B",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "time": "20:00",
       "rival": "Cualquier Cosa",
       "home": false,
@@ -405,7 +405,7 @@
       "time": "20:00",
       "rival": "El Tablero",
       "home": true,
-      "result": null,
+      "result": "9/12 · 5/12",
       "jornada": 4,
       "place": "Estación Guaguas · Morro Jable",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
@@ -489,13 +489,13 @@
     },
     {
       "team": "La Lajita",
-      "date": "2026-11-17",
+      "date": "2026-11-21",
       "time": "19:00",
       "rival": "Atlético Pájara B",
-      "home": false,
+      "home": true,
       "jornada": 2,
       "place": "Cancha Fútbol · La Lajita",
-      "result": "0/12 · 8/12",
+      "result": null,
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
@@ -566,13 +566,13 @@
     },
     {
       "team": "La Lajita",
-      "date": "2027-01-30",
-      "time": "19:00",
+      "date": "2026-12-03",
+      "time": "20:00",
       "rival": "Tarajalejo",
-      "home": true,
-      "jornada": 9,
-      "place": "Cancha Fútbol · La Lajita",
-      "result": null,
+      "home": false,
+      "jornada": 4,
+      "place": "Cancha · Tarajalejo",
+      "result": "6/12 · 1/12",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
@@ -588,24 +588,24 @@
     },
     {
       "team": "Cualquier Cosa",
-      "date": "",
-      "time": "",
+      "date": "2026-12-04",
+      "time": "20:00",
       "rival": "El Cuchillete",
       "home": true,
       "result": "12/9 · 12/10",
-      "jornada": null,
-      "place": "",
+      "jornada": 4,
+      "place": "Centro Cultural · Tequital",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     },
     {
       "team": "Atlético Pájara A",
-      "date": "",
-      "time": "",
-      "rival": "Las Marismas",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "rival": "La Marisma",
       "home": true,
-      "result": "12/6 · 12/8",
-      "jornada": null,
-      "place": "",
+      "result": "12/6 · 12/10",
+      "jornada": 4,
+      "place": "Merendero · Pájara",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     },
     {
@@ -621,13 +621,13 @@
     },
     {
       "team": "La Placeta",
-      "date": "",
-      "time": "",
+      "date": "2026-12-03",
+      "time": "20:00",
       "rival": "Tindaya Chamajos",
       "home": true,
       "result": "1/12 · 5/12",
       "jornada": 4,
-      "place": "",
+      "place": "Canchas Santa Rita · Los Estancos",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     },
     {
@@ -644,35 +644,134 @@
     {
       "team": "El Cuchillete",
       "date": "2026-12-10",
-      "time": "",
+      "time": "20:30",
       "rival": "Atlético Pájara A",
       "home": true,
       "result": "3/12 · 12/1",
       "jornada": 5,
-      "place": "",
+      "place": "Centro Cultural · Juan Gopar",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     },
     {
-      "team": "Tindaya Chamajo",
-      "date": "",
-      "time": "",
+      "team": "Tindaya Chamajos",
+      "date": "2026-12-12",
+      "time": "18:00",
       "rival": "Lajares",
       "home": true,
       "result": "12/3 · 12/9",
       "jornada": 5,
-      "place": "",
+      "place": "Centro Cultural · Tindaya",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     },
     {
       "team": "Pollo Máguez",
-      "date": "",
-      "time": "",
+      "date": "2026-12-11",
+      "time": "20:00",
       "rival": "Tamasite",
       "home": true,
       "result": "6/12 · 8/12",
       "jornada": 5,
-      "place": "",
+      "place": "Campo Lucha · Las Playitas",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "Pollo Máguez",
+      "date": "2026-11-27",
+      "time": "20:00",
+      "rival": "La Placeta",
+      "home": true,
+      "result": "11/12 · 12/5",
+      "jornada": 3,
+      "place": "Campo Lucha · Las Playitas",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "Tamasite",
+      "date": "2026-11-27",
+      "time": "20:00",
+      "rival": "Lajares",
+      "home": true,
+      "result": "12/4 · 12/7",
+      "jornada": 3,
+      "place": "Entrada hotel · Las Playitas",
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "La Marisma",
+      "date": "2026-11-26",
+      "time": "20:30",
+      "rival": "El Cuchillete",
+      "home": true,
+      "result": "9/12 · 11/12",
+      "jornada": 3,
+      "place": "Campo Lucha · Las Playitas",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "El Tablero",
+      "date": "2026-11-26",
+      "time": "20:00",
+      "rival": "Atlético Pájara A",
+      "home": true,
+      "result": "12/4 · 12/3",
+      "jornada": 3,
+      "place": "Muelle · Gran Tarajal",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "Atlético Pájara A",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "rival": "La Marisma",
+      "home": true,
+      "result": "12/6 · 12/10",
+      "jornada": 4,
+      "place": "Merendero · Pájara",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "Atlético Pájara B",
+      "date": "2026-11-26",
+      "time": "20:00",
+      "rival": "Tarajalejo",
+      "home": true,
+      "result": "4/12 · 10/12",
+      "jornada": 3,
+      "place": "Merendero · Pájara",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Tequital",
+      "date": "2026-11-26",
+      "time": "20:00",
+      "rival": "La Burrera",
+      "home": true,
+      "result": "12/5 · 1/12",
+      "jornada": 3,
+      "place": "Centro Cultural · Tequital",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Tequital",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "rival": "Menta y Chocolate",
+      "home": true,
+      "result": "12/6 · 12/0",
+      "jornada": 4,
+      "place": "Centro Cultural · Tequital",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "La Burrera",
+      "date": "2026-12-03",
+      "time": "20:30",
+      "rival": "Atlético Pájara B",
+      "home": true,
+      "result": "12/10 · 12/1",
+      "jornada": 4,
+      "place": "Campo Lucha · Las Playitas",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],
   "players": [
@@ -869,19 +968,6 @@
   "standingsL": [
     {
       "pos": 1,
-      "team": "La Burrera",
-      "pj": 5,
-      "g": 2,
-      "e": 3,
-      "p": 0,
-      "pts": 7,
-      "tf": 99,
-      "tc": 81,
-      "dif": 18,
-      "total": 180
-    },
-    {
-      "pos": 2,
       "team": "Tequital",
       "pj": 4,
       "g": 2,
@@ -894,56 +980,69 @@
       "total": 130
     },
     {
-      "pos": 3,
-      "team": "La Lajita",
-      "pj": 5,
+      "pos": 2,
+      "team": "La Burrera",
+      "pj": 4,
       "g": 2,
       "e": 2,
-      "p": 1,
+      "p": 0,
       "pts": 6,
-      "tf": 97,
-      "tc": 77,
-      "dif": 20,
-      "total": 174
+      "tf": 77,
+      "tc": 58,
+      "dif": 19,
+      "total": 135
+    },
+    {
+      "pos": 3,
+      "team": "Menta y Chocolate",
+      "pj": 4,
+      "g": 1,
+      "e": 2,
+      "p": 1,
+      "pts": 4,
+      "tf": 65,
+      "tc": 65,
+      "dif": 0,
+      "total": 130
     },
     {
       "pos": 4,
-      "team": "Menta y Chocolate",
-      "pj": 5,
-      "g": 2,
-      "e": 2,
+      "team": "La Lajita",
+      "pj": 3,
+      "g": 1,
+      "e": 1,
       "p": 1,
-      "pts": 6,
-      "tf": 89,
-      "tc": 69,
-      "dif": 20,
-      "total": 158
+      "pts": 3,
+      "tf": 50,
+      "tc": 47,
+      "dif": 3,
+      "total": 97
     },
     {
       "pos": 5,
       "team": "Tarajalejo",
-      "pj": 5,
+      "pj": 4,
       "g": 1,
       "e": 1,
-      "p": 3,
+      "p": 2,
       "pts": 3,
-      "tf": 68,
-      "tc": 107,
-      "dif": -39,
-      "total": 175
+      "tf": 64,
+      "tc": 83,
+      "dif": -19,
+      "total": 147
     },
     {
       "pos": 6,
       "team": "Atlético Pájara B",
-      "pj": 4,
+      "pj": 3,
       "g": 0,
       "e": 0,
-      "p": 4,
+      "p": 3,
       "pts": 0,
-      "tf": 43,
-      "tc": 96,
-      "dif": -53,
-      "total": 139
+      "tf": 35,
+      "tc": 72,
+      "dif": -37,
+      "total": 107
     }
   ],
   "groupResults": [
@@ -960,7 +1059,7 @@
             },
             {
               "home": "Tamasite",
-              "away": "Chamajo Tindaya",
+              "away": "Tindaya Chamajos",
               "score": "6/12 · 12/0"
             },
             {
@@ -979,7 +1078,7 @@
               "score": "3/12 · 4/12"
             },
             {
-              "home": "Chamajo Tindaya",
+              "home": "Tindaya Chamajos",
               "away": "Pollo Máguez",
               "score": "2/12 · 3/12"
             },
@@ -999,7 +1098,7 @@
               "score": "11/12 · 12/5"
             },
             {
-              "home": "Chamajos",
+              "home": "Tindaya Chamajos",
               "away": "Morro Jable A",
               "score": "12/8 · 12/4"
             },
@@ -1034,7 +1133,7 @@
           "jornada": 5,
           "matches": [
             {
-              "home": "Tindaya Chamajo",
+              "home": "Tindaya Chamajos",
               "away": "Lajares",
               "score": "12/3 · 12/9"
             },
@@ -1079,9 +1178,9 @@
           "jornada": 2,
           "matches": [
             {
-              "home": "Pájara A",
+              "home": "Atlético Pájara A",
               "away": "Cualquier Cosa",
-              "score": "4/12 · 10/13"
+              "score": "4/12 · 10/12"
             },
             {
               "home": "El Cuchillete",
@@ -1107,6 +1206,11 @@
               "home": "La Marisma",
               "away": "El Cuchillete",
               "score": "9/12 · 11/12"
+            },
+            {
+              "home": "El Tablero",
+              "away": "Atlético Pájara A",
+              "score": "12/4 · 12/3"
             }
           ]
         },
@@ -1114,9 +1218,19 @@
           "jornada": 4,
           "matches": [
             {
-              "home": "El Tablero",
-              "away": "Atlético Pájara A",
-              "score": "12/4 · 12/3"
+              "home": "Atlético Pájara A",
+              "away": "La Marisma",
+              "score": "12/6 · 12/10"
+            },
+            {
+              "home": "Cualquier Cosa",
+              "away": "El Cuchillete",
+              "score": "12/9 · 12/10"
+            },
+            {
+              "home": "Morro Jable B",
+              "away": "El Tablero",
+              "score": "9/12 · 5/12"
             }
           ]
         },
@@ -1144,7 +1258,7 @@
               "score": "12/10 · 12/5"
             },
             {
-              "home": "Pájara B",
+              "home": "Atlético Pájara B",
               "away": "Menta y Chocolate",
               "score": "8/12 · 2/12"
             },
@@ -1159,9 +1273,9 @@
           "jornada": 2,
           "matches": [
             {
-              "home": "Pájara B",
-              "away": "La Lajita",
-              "score": "0/12 · 8/12"
+              "home": "La Lajita",
+              "away": "Atlético Pájara B",
+              "score": null
             },
             {
               "home": "Tarajalejo",
@@ -1179,7 +1293,7 @@
           "jornada": 3,
           "matches": [
             {
-              "home": "Pájara B",
+              "home": "Atlético Pájara B",
               "away": "Tarajalejo",
               "score": "4/12 · 10/12"
             },
@@ -1187,6 +1301,11 @@
               "home": "La Lajita",
               "away": "Menta y Chocolate",
               "score": "7/12 · 12/4"
+            },
+            {
+              "home": "Tequital",
+              "away": "La Burrera",
+              "score": "12/5 · 1/12"
             }
           ]
         },
@@ -1197,6 +1316,16 @@
               "home": "Tarajalejo",
               "away": "La Lajita",
               "score": "6/12 · 1/12"
+            },
+            {
+              "home": "Tequital",
+              "away": "Menta y Chocolate",
+              "score": "12/6 · 12/0"
+            },
+            {
+              "home": "La Burrera",
+              "away": "Atlético Pájara B",
+              "score": "12/10 · 12/1"
             }
           ]
         }

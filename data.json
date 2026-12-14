@@ -517,7 +517,7 @@
       "home": true,
       "jornada": 5,
       "place": "Cancha Fútbol · La Lajita",
-      "result": null,
+      "result": "11/12 · 12/10",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
@@ -750,6 +750,28 @@
       "jornada": 5,
       "place": "Muelle · Gran Tarajal",
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "Menta y Chocolate",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "rival": "Tarajalejo",
+      "home": true,
+      "result": "12/3 · 12/1",
+      "jornada": 5,
+      "place": "Muelle · Gran Tarajal",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Atlético Pájara B",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "rival": "Tequital",
+      "home": true,
+      "result": null,
+      "jornada": 5,
+      "place": "Merendero · Pájara",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],
   "players": [
@@ -921,7 +943,7 @@
       "time": "10:12"
     }
   ],
-  "_syncStamp": "2026-12-14T18:04:31.906Z",
+  "_syncStamp": "2026-12-14T18:05:02.476Z",
   "trainings": [],
   "gallery": [],
   "venue": {
@@ -946,6 +968,19 @@
   "standingsL": [
     {
       "pos": 1,
+      "team": "La Burrera",
+      "pj": 5,
+      "g": 2,
+      "e": 3,
+      "p": 0,
+      "pts": 7,
+      "tf": 99,
+      "tc": 81,
+      "dif": 18,
+      "total": 180
+    },
+    {
+      "pos": 2,
       "team": "Tequital",
       "pj": 4,
       "g": 2,
@@ -958,56 +993,43 @@
       "total": 130
     },
     {
-      "pos": 2,
-      "team": "La Burrera",
-      "pj": 4,
-      "g": 2,
-      "e": 2,
-      "p": 0,
-      "pts": 6,
-      "tf": 77,
-      "tc": 58,
-      "dif": 19,
-      "total": 135
-    },
-    {
       "pos": 3,
       "team": "Menta y Chocolate",
+      "pj": 5,
+      "g": 2,
+      "e": 2,
+      "p": 1,
+      "pts": 6,
+      "tf": 89,
+      "tc": 69,
+      "dif": 20,
+      "total": 158
+    },
+    {
+      "pos": 4,
+      "team": "La Lajita",
       "pj": 4,
       "g": 1,
       "e": 2,
       "p": 1,
       "pts": 4,
-      "tf": 65,
-      "tc": 65,
-      "dif": 0,
-      "total": 130
-    },
-    {
-      "pos": 4,
-      "team": "La Lajita",
-      "pj": 3,
-      "g": 1,
-      "e": 1,
-      "p": 1,
-      "pts": 3,
-      "tf": 50,
-      "tc": 47,
-      "dif": 3,
-      "total": 97
+      "tf": 73,
+      "tc": 69,
+      "dif": 4,
+      "total": 142
     },
     {
       "pos": 5,
       "team": "Tarajalejo",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
       "e": 1,
-      "p": 2,
+      "p": 3,
       "pts": 3,
-      "tf": 64,
-      "tc": 83,
-      "dif": -19,
-      "total": 147
+      "tf": 68,
+      "tc": 107,
+      "dif": -39,
+      "total": 175
     },
     {
       "pos": 6,
@@ -1314,6 +1336,26 @@
               "home": "La Burrera",
               "away": "Atlético Pájara B",
               "score": "12/10 · 12/1"
+            }
+          ]
+        },
+        {
+          "jornada": 5,
+          "matches": [
+            {
+              "home": "Menta y Chocolate",
+              "away": "Tarajalejo",
+              "score": "12/3 · 12/1"
+            },
+            {
+              "home": "La Lajita",
+              "away": "La Burrera",
+              "score": "11/12 · 12/10"
+            },
+            {
+              "home": "Atlético Pájara B",
+              "away": "Tequital",
+              "score": null
             }
           ]
         }

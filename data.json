@@ -1,16 +1,38 @@
 {
   "nextMatch": {
-    "team": "Morro Jable A",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "rival": "Pollo Máguez",
-    "home": true,
+    "team": "Morro Jable B",
+    "date": "2026-12-14",
+    "time": "20:30",
+    "rival": "La Marisma",
+    "home": false,
     "result": null,
-    "jornada": 6,
-    "place": "Estación de Guaguas de Morro Jable",
-    "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    "jornada": 5,
+    "place": "Campo Lucha · Las Playitas",
+    "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
   },
   "nextMatches": [
+    {
+      "team": "Morro Jable B",
+      "date": "2026-12-14",
+      "time": "20:30",
+      "rival": "La Marisma",
+      "home": false,
+      "result": null,
+      "jornada": 5,
+      "place": "Campo Lucha · Las Playitas",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
+    {
+      "team": "Morro Jable B",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "rival": "Atlético Pájara A",
+      "home": false,
+      "result": null,
+      "jornada": 6,
+      "place": "Merendero · Pájara",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
+    },
     {
       "team": "Morro Jable A",
       "date": "2026-12-18",
@@ -537,9 +559,9 @@
       "date": "2027-01-14",
       "time": "20:00",
       "rival": "Atlético Pájara B",
-      "home": false,
+      "home": true,
       "jornada": 7,
-      "place": "Merendero · Pájara",
+      "place": "Cancha Fútbol · La Lajita",
       "result": null,
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },

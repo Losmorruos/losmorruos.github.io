@@ -170,17 +170,29 @@
     {
       "pos": 4,
       "team": "Morro Jable B",
-      "pj": 4,
+      "pj": 5,
       "g": 1,
       "e": 1,
-      "p": 2,
+      "p": 3,
       "pts": 3,
-      "tf": 62,
-      "tc": 67,
-      "dif": -5
+      "tf": 71,
+      "tc": 91,
+      "dif": -20
     },
     {
       "pos": 5,
+      "team": "La Marisma",
+      "pj": 5,
+      "g": 1,
+      "e": 1,
+      "p": 3,
+      "pts": 3,
+      "tf": 82,
+      "tc": 103,
+      "dif": -21
+    },
+    {
+      "pos": 6,
       "team": "Atlético Pájara A",
       "pj": 5,
       "g": 1,
@@ -190,18 +202,6 @@
       "tf": 65,
       "tc": 103,
       "dif": -38
-    },
-    {
-      "pos": 6,
-      "team": "La Marisma",
-      "pj": 4,
-      "g": 0,
-      "e": 1,
-      "p": 3,
-      "pts": 1,
-      "tf": 58,
-      "tc": 94,
-      "dif": -36
     }
   ],
   "standings": [
@@ -1273,7 +1273,7 @@
             {
               "home": "La Marisma",
               "away": "Morro Jable B",
-              "score": null
+              "score": "12/2 · 12/7"
             }
           ]
         }

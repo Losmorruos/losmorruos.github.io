@@ -551,7 +551,7 @@
       "home": true,
       "jornada": 6,
       "place": "Cancha Fútbol · La Lajita",
-      "result": null,
+      "result": "12/3 · 9/12",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     },
     {
@@ -795,6 +795,17 @@
       "jornada": 5,
       "place": "Merendero · Pájara",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Tarajalejo",
+      "date": "",
+      "time": "",
+      "rival": "La Burrera",
+      "home": true,
+      "result": "11/12 · 3/12",
+      "jornada": 6,
+      "place": "",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],
   "players": [
@@ -966,7 +977,7 @@
       "time": "10:12"
     }
   ],
-  "_syncStamp": "2026-12-14T18:05:02.476Z",
+  "_syncStamp": "2026-12-18T01:20:57.914Z",
   "trainings": [],
   "gallery": [],
   "venue": {
@@ -992,41 +1003,41 @@
     {
       "pos": 1,
       "team": "La Burrera",
+      "pj": 6,
+      "g": 3,
+      "e": 3,
+      "p": 0,
+      "pts": 9,
+      "tf": 123,
+      "tc": 95,
+      "dif": 28,
+      "total": 218
+    },
+    {
+      "pos": 2,
+      "team": "Tequital",
       "pj": 5,
       "g": 2,
       "e": 3,
       "p": 0,
       "pts": 7,
-      "tf": 99,
-      "tc": 81,
-      "dif": 18,
-      "total": 180
-    },
-    {
-      "pos": 2,
-      "team": "Tequital",
-      "pj": 4,
-      "g": 2,
-      "e": 2,
-      "p": 0,
-      "pts": 6,
-      "tf": 82,
-      "tc": 48,
-      "dif": 34,
-      "total": 130
+      "tf": 97,
+      "tc": 69,
+      "dif": 28,
+      "total": 166
     },
     {
       "pos": 3,
       "team": "La Lajita",
-      "pj": 5,
+      "pj": 6,
       "g": 2,
-      "e": 2,
+      "e": 3,
       "p": 1,
-      "pts": 6,
-      "tf": 97,
-      "tc": 77,
-      "dif": 20,
-      "total": 174
+      "pts": 7,
+      "tf": 118,
+      "tc": 92,
+      "dif": 26,
+      "total": 210
     },
     {
       "pos": 4,
@@ -1044,15 +1055,15 @@
     {
       "pos": 5,
       "team": "Tarajalejo",
-      "pj": 5,
+      "pj": 6,
       "g": 1,
       "e": 1,
-      "p": 3,
+      "p": 4,
       "pts": 3,
-      "tf": 68,
-      "tc": 107,
-      "dif": -39,
-      "total": 175
+      "tf": 82,
+      "tc": 131,
+      "dif": -49,
+      "total": 213
     },
     {
       "pos": 6,
@@ -1389,6 +1400,21 @@
               "home": "La Lajita",
               "away": "Atlético Pájara B",
               "score": null
+            }
+          ]
+        },
+        {
+          "jornada": 6,
+          "matches": [
+            {
+              "home": "Tarajalejo",
+              "away": "La Burrera",
+              "score": "11/12 · 3/12"
+            },
+            {
+              "home": "La Lajita",
+              "away": "Tequital",
+              "score": "12/3 · 9/12"
             }
           ]
         }

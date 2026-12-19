@@ -780,7 +780,7 @@
       "time": "19:00",
       "rival": "Tequital",
       "home": true,
-      "result": null,
+      "result": "3/12 · 0/12",
       "jornada": 5,
       "place": "Merendero · Pájara",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
@@ -815,6 +815,17 @@
       "result": "10/12 · 12/3",
       "jornada": 6,
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
+    },
+    {
+      "team": "Menta y Chocolate",
+      "date": "",
+      "time": "",
+      "rival": "Atlético Pájara B",
+      "home": true,
+      "result": "12/11 · 12/0",
+      "jornada": 6,
+      "place": "",
+      "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
     }
   ],
   "players": [
@@ -1011,6 +1022,19 @@
   "standingsL": [
     {
       "pos": 1,
+      "team": "Tequital",
+      "pj": 6,
+      "g": 3,
+      "e": 3,
+      "p": 0,
+      "pts": 9,
+      "tf": 121,
+      "tc": 72,
+      "dif": 49,
+      "total": 193
+    },
+    {
+      "pos": 2,
       "team": "La Burrera",
       "pj": 6,
       "g": 3,
@@ -1023,20 +1047,20 @@
       "total": 218
     },
     {
-      "pos": 2,
-      "team": "Tequital",
-      "pj": 5,
-      "g": 2,
-      "e": 3,
-      "p": 0,
-      "pts": 7,
-      "tf": 97,
-      "tc": 69,
-      "dif": 28,
-      "total": 166
+      "pos": 3,
+      "team": "Menta y Chocolate",
+      "pj": 6,
+      "g": 3,
+      "e": 2,
+      "p": 1,
+      "pts": 8,
+      "tf": 113,
+      "tc": 80,
+      "dif": 33,
+      "total": 193
     },
     {
-      "pos": 3,
+      "pos": 4,
       "team": "La Lajita",
       "pj": 6,
       "g": 2,
@@ -1047,19 +1071,6 @@
       "tc": 92,
       "dif": 26,
       "total": 210
-    },
-    {
-      "pos": 4,
-      "team": "Menta y Chocolate",
-      "pj": 5,
-      "g": 2,
-      "e": 2,
-      "p": 1,
-      "pts": 6,
-      "tf": 89,
-      "tc": 69,
-      "dif": 20,
-      "total": 158
     },
     {
       "pos": 5,
@@ -1077,15 +1088,15 @@
     {
       "pos": 6,
       "team": "Atlético Pájara B",
-      "pj": 4,
+      "pj": 6,
       "g": 0,
       "e": 0,
-      "p": 4,
+      "p": 6,
       "pts": 0,
-      "tf": 43,
-      "tc": 96,
-      "dif": -53,
-      "total": 139
+      "tf": 57,
+      "tc": 144,
+      "dif": -87,
+      "total": 201
     }
   ],
   "groupResults": [
@@ -1398,7 +1409,7 @@
             {
               "home": "Atlético Pájara B",
               "away": "Tequital",
-              "score": null
+              "score": "3/12 · 0/12"
             }
           ]
         },
@@ -1424,6 +1435,11 @@
               "home": "La Lajita",
               "away": "Tequital",
               "score": "12/3 · 9/12"
+            },
+            {
+              "home": "Menta y Chocolate",
+              "away": "Atlético Pájara B",
+              "score": "12/11 · 12/0"
             }
           ]
         }

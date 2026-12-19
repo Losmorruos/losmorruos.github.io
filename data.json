@@ -34,17 +34,6 @@
       "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     },
     {
-      "team": "Morro Jable A",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "rival": "Pollo Máguez",
-      "home": true,
-      "result": null,
-      "jornada": 6,
-      "place": "Estación de Guaguas de Morro Jable",
-      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
-    },
-    {
       "team": "La Lajita",
       "date": "2026-12-19",
       "time": "19:00",
@@ -60,37 +49,37 @@
     {
       "pos": 1,
       "team": "Tamasite",
-      "pj": 5,
+      "pj": 6,
       "g": 4,
-      "e": 1,
+      "e": 2,
       "p": 0,
-      "pts": 9,
-      "tf": 114,
-      "tc": 52,
-      "dif": 62
+      "pts": 10,
+      "tf": 135,
+      "tc": 68,
+      "dif": 67
     },
     {
       "pos": 2,
       "team": "Tindaya Chamajos",
-      "pj": 5,
+      "pj": 6,
       "g": 3,
-      "e": 1,
+      "e": 2,
       "p": 1,
-      "pts": 7,
-      "tf": 89,
-      "tc": 72,
-      "dif": 17
+      "pts": 8,
+      "tf": 105,
+      "tc": 93,
+      "dif": 12
     },
     {
       "pos": 3,
       "team": "Pollo Máguez",
-      "pj": 5,
+      "pj": 6,
       "g": 2,
-      "e": 2,
+      "e": 3,
       "p": 1,
-      "pts": 6,
-      "tf": 101,
-      "tc": 70,
+      "pts": 7,
+      "tf": 118,
+      "tc": 87,
       "dif": 31
     },
     {
@@ -108,13 +97,13 @@
     {
       "pos": 5,
       "team": "Morro Jable A",
-      "pj": 5,
+      "pj": 6,
       "g": 1,
-      "e": 1,
+      "e": 2,
       "p": 3,
-      "pts": 3,
-      "tf": 70,
-      "tc": 107,
+      "pts": 4,
+      "tf": 87,
+      "tc": 124,
       "dif": -37
     },
     {
@@ -208,37 +197,37 @@
     {
       "pos": 1,
       "team": "Tamasite",
-      "pj": 5,
+      "pj": 6,
       "g": 4,
-      "e": 1,
+      "e": 2,
       "p": 0,
-      "pts": 9,
-      "tf": 114,
-      "tc": 52,
-      "dif": 62
+      "pts": 10,
+      "tf": 135,
+      "tc": 68,
+      "dif": 67
     },
     {
       "pos": 2,
       "team": "Tindaya Chamajos",
-      "pj": 5,
+      "pj": 6,
       "g": 3,
-      "e": 1,
+      "e": 2,
       "p": 1,
-      "pts": 7,
-      "tf": 89,
-      "tc": 72,
-      "dif": 17
+      "pts": 8,
+      "tf": 105,
+      "tc": 93,
+      "dif": 12
     },
     {
       "pos": 3,
       "team": "Pollo Máguez",
-      "pj": 5,
+      "pj": 6,
       "g": 2,
-      "e": 2,
+      "e": 3,
       "p": 1,
-      "pts": 6,
-      "tf": 101,
-      "tc": 70,
+      "pts": 7,
+      "tf": 118,
+      "tc": 87,
       "dif": 31
     },
     {
@@ -256,13 +245,13 @@
     {
       "pos": 5,
       "team": "Morro Jable A",
-      "pj": 5,
+      "pj": 6,
       "g": 1,
-      "e": 1,
+      "e": 2,
       "p": 3,
-      "pts": 3,
-      "tf": 70,
-      "tc": 107,
+      "pts": 4,
+      "tf": 87,
+      "tc": 124,
       "dif": -37
     },
     {
@@ -340,7 +329,7 @@
       "time": "20:00",
       "rival": "Pollo Máguez",
       "home": true,
-      "result": null,
+      "result": "5/12 · 12/5",
       "jornada": 6,
       "place": "Estación guaguas · Morro Jable",
       "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
@@ -806,6 +795,16 @@
       "jornada": 6,
       "place": "",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "Tindaya Chamajos",
+      "date": "",
+      "time": "",
+      "rival": "Tamasite",
+      "home": true,
+      "result": "12/9 · 4/12",
+      "jornada": 6,
+      "comp": "1ª Categoría Masculina · Grupo Segundo (B)"
     }
   ],
   "players": [

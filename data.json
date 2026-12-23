@@ -1202,6 +1202,26 @@
               "score": "6/12 · 8/12"
             }
           ]
+        },
+        {
+          "jornada": 6,
+          "matches": [
+            {
+              "home": "Tindaya Chamajos",
+              "away": "Tamasite",
+              "score": "12/9 · 4/12"
+            },
+            {
+              "home": "Morro Jable A",
+              "away": "Pollo Máguez",
+              "score": "5/12 · 12/5"
+            },
+            {
+              "home": "La Placeta",
+              "away": "Lajares",
+              "score": "10/12 · 12/3"
+            }
+          ]
         }
       ]
     },

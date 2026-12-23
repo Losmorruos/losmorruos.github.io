@@ -122,6 +122,18 @@
   "standingsB": [
     {
       "pos": 1,
+      "team": "El Tablero",
+      "pj": 6,
+      "g": 3,
+      "e": 3,
+      "p": 0,
+      "pts": 9,
+      "tf": 130,
+      "tc": 78,
+      "dif": 52
+    },
+    {
+      "pos": 2,
       "team": "Cualquier Cosa",
       "pj": 5,
       "g": 4,
@@ -133,28 +145,16 @@
       "dif": 44
     },
     {
-      "pos": 2,
-      "team": "El Tablero",
-      "pj": 5,
-      "g": 3,
-      "e": 2,
-      "p": 0,
-      "pts": 8,
-      "tf": 110,
-      "tc": 57,
-      "dif": 53
-    },
-    {
       "pos": 3,
       "team": "El Cuchillete",
-      "pj": 5,
+      "pj": 6,
       "g": 1,
-      "e": 2,
+      "e": 3,
       "p": 2,
-      "pts": 4,
-      "tf": 76,
-      "tc": 94,
-      "dif": -18
+      "pts": 5,
+      "tf": 97,
+      "tc": 114,
+      "dif": -17
     },
     {
       "pos": 4,
@@ -170,18 +170,6 @@
     },
     {
       "pos": 5,
-      "team": "La Marisma",
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "pts": 3,
-      "tf": 82,
-      "tc": 103,
-      "dif": -21
-    },
-    {
-      "pos": 6,
       "team": "Atlético Pájara A",
       "pj": 5,
       "g": 1,
@@ -191,6 +179,18 @@
       "tf": 65,
       "tc": 103,
       "dif": -38
+    },
+    {
+      "pos": 6,
+      "team": "La Marisma",
+      "pj": 5,
+      "g": 1,
+      "e": 1,
+      "p": 3,
+      "pts": 3,
+      "tf": 82,
+      "tc": 103,
+      "dif": -21
     }
   ],
   "standings": [

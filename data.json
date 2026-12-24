@@ -122,6 +122,18 @@
   "standingsB": [
     {
       "pos": 1,
+      "team": "Cualquier Cosa",
+      "pj": 6,
+      "g": 5,
+      "e": 1,
+      "p": 0,
+      "pts": 11,
+      "tf": 135,
+      "tc": 71,
+      "dif": 64
+    },
+    {
+      "pos": 2,
       "team": "El Tablero",
       "pj": 6,
       "g": 3,
@@ -131,18 +143,6 @@
       "tf": 130,
       "tc": 78,
       "dif": 52
-    },
-    {
-      "pos": 2,
-      "team": "Cualquier Cosa",
-      "pj": 5,
-      "g": 4,
-      "e": 1,
-      "p": 0,
-      "pts": 9,
-      "tf": 111,
-      "tc": 67,
-      "dif": 44
     },
     {
       "pos": 3,
@@ -183,14 +183,14 @@
     {
       "pos": 6,
       "team": "La Marisma",
-      "pj": 5,
+      "pj": 6,
       "g": 1,
       "e": 1,
-      "p": 3,
+      "p": 4,
       "pts": 3,
-      "tf": 82,
-      "tc": 103,
-      "dif": -21
+      "tf": 86,
+      "tc": 127,
+      "dif": -41
     }
   ],
   "standings": [
@@ -826,6 +826,17 @@
       "jornada": 6,
       "place": "",
       "comp": "2ª Categoría Masculina · Grupo Cuarto (D)"
+    },
+    {
+      "team": "La Marisma",
+      "date": "",
+      "time": "",
+      "rival": "Cualquier Cosa",
+      "home": true,
+      "result": "4/12 · 0/12",
+      "jornada": 6,
+      "place": "",
+      "comp": "2ª Categoría Masculina · Grupo Quinto (E)"
     }
   ],
   "players": [
@@ -1325,6 +1336,16 @@
               "home": "La Marisma",
               "away": "Morro Jable B",
               "score": "12/2 · 12/7"
+            }
+          ]
+        },
+        {
+          "jornada": 6,
+          "matches": [
+            {
+              "home": "La Marisma",
+              "away": "Cualquier Cosa",
+              "score": "4/12 · 0/12"
             }
           ]
         }
